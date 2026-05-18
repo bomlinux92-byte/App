@@ -19,27 +19,24 @@ Only **Domain Admins** can create and manage Domain Groups.
 
 ## Where to find Domain Groups
 
-1. Click the navigation tabs (on the left on web, on the bottom on mobile). 
-2. Click **Workspaces**.
-3. Choose your domain.
-4. Click **Groups**.
+1. In the **navigation tabs** (on the left on web, and at the bottom on mobile), click **Workspaces**.
+2. Scroll to **Domains** and click your domain.
+3. Click **Groups**.
 
 ---
 
 ## How to create a Domain Group
 
-To create a Domain Group: 
-
-1. From your domain page, click **Groups**.
+1. Follow the steps in **Where to find Domain Groups** above to open your domain's **Groups** page.
 2. Click **Create group**.
-3. Configure the group settings.
+3. Enable or disable the permission toggles you need (see **What Domain Group permission settings control** below).
 4. Click **Save**.
 
 ---
 
-## What each Domain Group permission setting controls
-
 ## What Domain Group permission settings control
+
+When creating or editing a Domain Group, you can configure the following settings:
 
 **Default group**
 
@@ -63,25 +60,7 @@ Set a preferred workspace to automatically route a group’s expenses and report
 
 **Expensify Card preferred workspace**
 
-If a preferred workspace is set, enable this option to automatically post **Expensify Card** transactions to that workspace. This ensures transactions are routed correctly and reconciliation is simplified. 
-
----
-
-## How to enforce workspace rules for domain members
-
-Create a **Domain Group** and enable **Strictly enforce expense workspace rules** to prevent report submission unless all workspace rules are met. This helps automate compliance and reduce back-and-forth corrections.
-
-## How to prevent members from creating workspaces
-
-Enable **Restrict expense workspace creation/removal** to block unauthorized workspace creation. This keeps workspace structure controlled and consistent.
-
-## How to require employees to use their company email
-
-Enable **Restrict primary contact method selection** to ensure members use their company email address instead of a personal email. This improves domain security and access control.
-
-## How to automatically route expenses to a Preferred workspace
-
-Set a **Preferred workspace** to automatically route expenses and reports for that group. If using the Expensify Card, enable **Expensify Card preferred workspace** to route card transactions as well.
+If a preferred workspace is set, enable this option to automatically post **Expensify Card** transactions to that workspace. This ensures transactions are routed correctly and reconciliation is simplified.
 
 ---
 
